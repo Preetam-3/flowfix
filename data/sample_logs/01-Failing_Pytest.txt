@@ -1,0 +1,153 @@
+2026-12-07T19:53:38.7357448Z Current runner version: '2.338.2'
+2026-12-07T19:53:38.7382316Z ##[group]Runner Image Provisioner
+2026-12-07T19:53:38.7383157Z Hosted Compute Agent
+2026-12-07T19:53:38.7383747Z Version: 20261111.635
+2026-12-07T19:53:38.7384381Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-07T19:53:38.7385072Z Build Date: 2026-11-11T01:49:01Z
+2026-12-07T19:53:38.7385726Z Worker ID: {af09a0fb-54ad-49fe-b203-0530f78236e1}
+2026-12-07T19:53:38.7386372Z Region: westus3
+2026-12-07T19:53:38.7387041Z Cloud: Azure
+2026-12-07T19:53:38.7387531Z ##[endgroup]
+2026-12-07T19:53:38.7389025Z ##[group]Operating System
+2026-12-07T19:53:38.7389637Z Ubuntu
+2026-12-07T19:53:38.7390116Z 26.04.1
+2026-12-07T19:53:38.7390605Z LTS
+2026-12-07T19:53:38.7391070Z ##[endgroup]
+2026-12-07T19:53:38.7391566Z ##[group]Runner Image
+2026-12-07T19:53:38.7392161Z Image: ubuntu-26.04
+2026-12-07T19:53:38.7392674Z Version: 20261129.15.1
+2026-12-07T19:53:38.7393919Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-07T19:53:38.7395264Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-07T19:53:38.7396173Z ##[endgroup]
+2026-12-07T19:53:38.7397692Z ##[group]GITHUB_TOKEN Permissions
+2026-12-07T19:53:38.7399948Z Contents: read
+2026-12-07T19:53:38.7400513Z Metadata: read
+2026-12-07T19:53:38.7401141Z Packages: read
+2026-12-07T19:53:38.7401653Z ##[endgroup]
+2026-12-07T19:53:38.7403665Z Secret source: Actions
+2026-12-07T19:53:38.7404990Z Cache mode: write
+2026-12-07T19:53:38.7405652Z Prepare workflow directory
+2026-12-07T19:53:38.7765327Z Prepare all required actions
+2026-12-07T19:53:38.7856171Z Getting action download info
+2026-12-07T19:53:39.1218105Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-07T19:53:39.1948233Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-07T19:53:39.3315639Z Complete job name: test
+2026-12-07T19:53:39.4085593Z ##[group]Run actions/checkout@v4
+2026-12-07T19:53:39.4086702Z with:
+2026-12-07T19:53:39.4087209Z   repository: Preetam-3/failing-ci-lab
+2026-12-07T19:53:39.4091050Z   token: ***
+2026-12-07T19:53:39.4091556Z   ssh-strict: true
+2026-12-07T19:53:39.4092051Z   ssh-user: git
+2026-12-07T19:53:39.4092547Z   persist-credentials: true
+2026-12-07T19:53:39.4093085Z   clean: true
+2026-12-07T19:53:39.4093617Z   sparse-checkout-cone-mode: true
+2026-12-07T19:53:39.4094193Z   fetch-depth: 1
+2026-12-07T19:53:39.4094667Z   fetch-tags: false
+2026-12-07T19:53:39.4095174Z   show-progress: true
+2026-12-07T19:53:39.4095662Z   lfs: false
+2026-12-07T19:53:39.4096131Z   submodules: false
+2026-12-07T19:53:39.4096736Z   set-safe-directory: true
+2026-12-07T19:53:39.4097260Z   allow-unsafe-pr-checkout: false
+2026-12-07T19:53:39.4098141Z ##[endgroup]
+2026-12-07T19:53:39.6755154Z Syncing repository: Preetam-3/failing-ci-lab
+2026-12-07T19:53:39.6758379Z ##[group]Getting Git version info
+2026-12-07T19:53:39.6759841Z Working directory is '/home/runner/work/failing-ci-lab/failing-ci-lab'
+2026-12-07T19:53:39.6761578Z [command]/usr/bin/git version
+2026-12-07T19:53:39.6762375Z git version 2.56.1
+2026-12-07T19:53:39.6764275Z ##[endgroup]
+2026-12-07T19:53:39.6769511Z Temporarily overriding HOME='/home/runner/work/_temp/718847a5-d2eb-4b37-a488-495208d1b91d' before making global git config changes
+2026-12-07T19:53:39.6771287Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-07T19:53:39.6772385Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/failing-ci-lab/failing-ci-lab
+2026-12-07T19:53:39.6773985Z Deleting the contents of '/home/runner/work/failing-ci-lab/failing-ci-lab'
+2026-12-07T19:53:39.6774977Z ##[group]Initializing the repository
+2026-12-07T19:53:39.6775633Z [command]/usr/bin/git init /home/runner/work/failing-ci-lab/failing-ci-lab
+2026-12-07T19:53:39.6864357Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-07T19:53:39.6866353Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-07T19:53:39.6868002Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-07T19:53:39.6869126Z hint: call:
+2026-12-07T19:53:39.6869792Z hint:
+2026-12-07T19:53:39.6870545Z hint: 	git config --global init.defaultBranch <name>
+2026-12-07T19:53:39.6871401Z hint:
+2026-12-07T19:53:39.6872397Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-07T19:53:39.6873845Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-07T19:53:39.6874511Z hint:
+2026-12-07T19:53:39.6874897Z hint: 	git branch -m <name>
+2026-12-07T19:53:39.6875321Z hint:
+2026-12-07T19:53:39.6875877Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-07T19:53:39.6877441Z Initialized empty Git repository in /home/runner/work/failing-ci-lab/failing-ci-lab/.git/
+2026-12-07T19:53:39.6885171Z [command]/usr/bin/git remote add origin https://github.com/Preetam-3/failing-ci-lab
+2026-12-07T19:53:39.6936909Z ##[endgroup]
+2026-12-07T19:53:39.6937690Z ##[group]Disabling automatic garbage collection
+2026-12-07T19:53:39.6941791Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-07T19:53:39.6987137Z ##[endgroup]
+2026-12-07T19:53:39.6988034Z ##[group]Setting up auth
+2026-12-07T19:53:39.6995177Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-07T19:53:39.7033433Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-07T19:53:39.7483175Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-07T19:53:39.7520341Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-07T19:53:39.7781683Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-07T19:53:39.7816129Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-07T19:53:39.8064426Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-07T19:53:39.8108596Z ##[endgroup]
+2026-12-07T19:53:39.8109552Z ##[group]Fetching the repository
+2026-12-07T19:53:39.8122218Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +66efec2d3b1045feb90687b91cedca4041661b72:refs/remotes/origin/master
+2026-12-07T19:53:40.2471013Z From https://github.com/Preetam-3/failing-ci-lab
+2026-12-07T19:53:40.2472406Z  * [new ref]         66efec2d3b1045feb90687b91cedca4041661b72 -> origin/master
+2026-12-07T19:53:40.2475151Z ##[endgroup]
+2026-12-07T19:53:40.2476081Z ##[group]Determining the checkout info
+2026-12-07T19:53:40.2477741Z ##[endgroup]
+2026-12-07T19:53:40.2483228Z [command]/usr/bin/git sparse-checkout disable
+2026-12-07T19:53:40.2536053Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-07T19:53:40.2568724Z ##[group]Checking out the ref
+2026-12-07T19:53:40.2574385Z [command]/usr/bin/git checkout --progress --force -B master refs/remotes/origin/master
+2026-12-07T19:53:40.2632113Z Reset branch 'master'
+2026-12-07T19:53:40.2637026Z branch 'master' set up to track 'origin/master'.
+2026-12-07T19:53:40.2645734Z ##[endgroup]
+2026-12-07T19:53:40.2689377Z [command]/usr/bin/git log -1 --format=%H
+2026-12-07T19:53:40.2713508Z 66efec2d3b1045feb90687b91cedca4041661b72
+2026-12-07T19:53:40.3046438Z ##[group]Run actions/setup-python@v5
+2026-12-07T19:53:40.3047490Z with:
+2026-12-07T19:53:40.3047988Z   python-version: 3.12
+2026-12-07T19:53:40.3048592Z   check-latest: false
+2026-12-07T19:53:40.3057183Z   token: ***
+2026-12-07T19:53:40.3057721Z   update-environment: true
+2026-12-07T19:53:40.3058566Z   allow-prereleases: false
+2026-12-07T19:53:40.3059218Z   freethreaded: false
+2026-12-07T19:53:40.3059787Z ##[endgroup]
+2026-12-07T19:53:40.4419604Z ##[group]Installed versions
+2026-12-07T19:53:40.4517292Z (node:2410) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-07T19:53:40.4520646Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-07T19:53:40.4521994Z Successfully set up CPython (3.12.16)
+2026-12-07T19:53:40.4523152Z ##[endgroup]
+2026-12-07T19:53:40.4697796Z ##[group]Run pip install -r requirements.txt
+2026-12-07T19:53:40.4699059Z [36;1mpip install -r requirements.txt[0m
+2026-12-07T19:53:40.4733931Z shell: /usr/bin/bash -e {0}
+2026-12-07T19:53:40.4734629Z env:
+2026-12-07T19:53:40.4735303Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-07T19:53:40.4736739Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-07T19:53:40.4738038Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-07T19:53:40.4739213Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-07T19:53:40.4740358Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-07T19:53:40.4741534Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-07T19:53:40.4742464Z ##[endgroup]
+2026-12-07T19:53:41.1500404Z ERROR: Invalid requirement: 'pytest=8.3.4': Expected semicolon (after name with no version specifier) or end
+2026-12-07T19:53:41.1502530Z     pytest=8.3.4
+2026-12-07T19:53:41.1503422Z           ^ (from line 1 of requirements.txt)
+2026-12-07T19:53:41.1504307Z Hint: = is not a valid operator. Did you mean == ?
+2026-12-07T19:53:41.1910635Z ##[error]Process completed with exit code 1.
+2026-12-07T19:53:41.2148468Z Post job cleanup.
+2026-12-07T19:53:41.3046199Z [command]/usr/bin/git version
+2026-12-07T19:53:41.3095856Z git version 2.56.1
+2026-12-07T19:53:41.3142947Z Temporarily overriding HOME='/home/runner/work/_temp/2213a057-a7a9-4f9c-adad-397feb5c8a60' before making global git config changes
+2026-12-07T19:53:41.3154391Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-07T19:53:41.3157523Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/failing-ci-lab/failing-ci-lab
+2026-12-07T19:53:41.3194411Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-07T19:53:41.3231407Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-07T19:53:41.3518837Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-07T19:53:41.3546277Z http.https://github.com/.extraheader
+2026-12-07T19:53:41.3559704Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-07T19:53:41.3604609Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-07T19:53:41.3914899Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-07T19:53:41.3965177Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-07T19:53:41.4438438Z Cleaning up orphan processes
+2026-12-07T19:53:41.5012128Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
