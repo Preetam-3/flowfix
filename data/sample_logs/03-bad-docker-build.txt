@@ -1,0 +1,32 @@
+2026-12-07T19:53:38.8050361Z Current runner version: '2.338.2'
+2026-12-07T19:53:38.8076752Z ##[group]Runner Image Provisioner
+2026-12-07T19:53:38.8077605Z Hosted Compute Agent
+2026-12-07T19:53:38.8078211Z Version: 20261111.635
+2026-12-07T19:53:38.8078822Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-07T19:53:38.8079492Z Build Date: 2026-11-11T01:49:01Z
+2026-12-07T19:53:38.8080168Z Worker ID: {a1741d78-a07d-43ab-ba0e-2ada91344b85}
+2026-12-07T19:53:38.8080825Z Region: westus3
+2026-12-07T19:53:38.8081677Z Cloud: Azure
+2026-12-07T19:53:38.8082244Z ##[endgroup]
+2026-12-07T19:53:38.8083857Z ##[group]Operating System
+2026-12-07T19:53:38.8084507Z Ubuntu
+2026-12-07T19:53:38.8084982Z 26.04.1
+2026-12-07T19:53:38.8085476Z LTS
+2026-12-07T19:53:38.8085986Z ##[endgroup]
+2026-12-07T19:53:38.8086502Z ##[group]Runner Image
+2026-12-07T19:53:38.8087080Z Image: ubuntu-26.04
+2026-12-07T19:53:38.8087607Z Version: 20261129.15.1
+2026-12-07T19:53:38.8088829Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-07T19:53:38.8090248Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-07T19:53:38.8091344Z ##[endgroup]
+2026-12-07T19:53:38.8092476Z ##[group]GITHUB_TOKEN Permissions
+2026-12-07T19:53:38.8094627Z Contents: read
+2026-12-07T19:53:38.8095225Z Metadata: read
+2026-12-07T19:53:38.8095778Z Packages: read
+2026-12-07T19:53:38.8096299Z ##[endgroup]
+2026-12-07T19:53:38.8098464Z Secret source: Actions
+2026-12-07T19:53:38.8099376Z Cache mode: write
+2026-12-07T19:53:38.8100047Z Prepare workflow directory
+2026-12-07T19:53:38.8457565Z Prepare all required actions
+2026-12-07T19:53:38.8530564Z Getting action download info
+2026-12-07T19:53:39.1966983Z ##[error]Unable to resolve action docker/setup-buildx-actions, repository not found
