@@ -30,12 +30,3 @@ class ClassificationResult(BaseModel):
     confidence: float
     matched_rules: list[str]
     evidence: list[EvidenceLine]
-
-
-class RuleSpec(BaseModel):
-    category: str
-    rule_name: str
-    pattern: str
-    confidence: float
-    context_before: int = 0
-    context_after: int = 0
