@@ -1,8 +1,6 @@
-# PipelineMedic 🩺
+# FlowFix 🩺
 
 **An AI assistant that investigates why your CI/CD pipeline failed, shows the evidence, and suggests a fix you can approve.**
-
-> Status: early development. The log-analysis core is being built first.
 
 ---
 
@@ -20,23 +18,23 @@ Now the detective work starts:
 
 This is slow, repetitive, and gets harder when a repository has many workflows and many commits.
 
-**PipelineMedic does this detective work for you.**
+**FlowFix does this detective work for you.**
 
 ---
 
-## What PipelineMedic does
+## What FlowFix does
 
 Think of it as a doctor for your pipeline:
 
-| A doctor... | PipelineMedic... |
-|---|---|
-| Reads your symptoms | Reads the failed workflow's logs and picks out the real errors |
-| Checks your history | Looks at recent commits, changed files and code diffs |
-| Compares with when you were healthy | Compares against the **last successful run** |
-| Orders tests before concluding | Collects evidence before naming a cause |
-| Gives a diagnosis with confidence | Writes a report that says what is confirmed, likely, or only possible |
-| Prescribes treatment | Suggests a fix, which **a human must approve** |
-| Follows up | Checks that the fix really made the pipeline pass |
+| A doctor...                         | FlowFix...                                                            |
+| ----------------------------------- | --------------------------------------------------------------------- |
+| Reads your symptoms                 | Reads the failed workflow's logs and picks out the real errors        |
+| Checks your history                 | Looks at recent commits, changed files and code diffs                 |
+| Compares with when you were healthy | Compares against the **last successful run**                          |
+| Orders tests before concluding      | Collects evidence before naming a cause                               |
+| Gives a diagnosis with confidence   | Writes a report that says what is confirmed, likely, or only possible |
+| Prescribes treatment                | Suggests a fix, which **a human must approve**                        |
+| Follows up                          | Checks that the fix really made the pipeline pass                     |
 
 ---
 
@@ -60,7 +58,7 @@ The key idea: **normal code collects the facts, the AI reasons about them, and c
 
 ## What a result looks like
 
-```text
+```
 Failure:      Docker image build failed
 Failed step:  "Build image" (job: build)
 
@@ -95,27 +93,27 @@ Every claim points to real evidence, and findings are labeled **confirmed**, **l
 
 Other ways to handle a failed pipeline all work to a degree. Here is how they compare:
 
-| | Manual debugging | Paste the log into a chatbot | RAG chatbot over your repo | **PipelineMedic** |
-|---|:---:|:---:|:---:|:---:|
-| Finds the real error in a long log | You do it | Partly | Partly | ✅ Automated |
-| Sees what changed since it last worked | You do it | ❌ | ❌ | ✅ Last-known-good comparison |
-| Backs claims with evidence | You do it | ❌ Often just a guess | ❌ | ✅ Every claim cites logs, diffs or files |
-| Says how sure it is | ❌ | ❌ | ❌ | ✅ Confirmed / likely / possible |
-| Avoids blaming the latest commit by default | You do it | ❌ | ❌ | ✅ Must show a connection first |
-| Proposes a fix | You write it | ✅ | ✅ | ✅ Reviewed by a human |
-| Checks the fix actually works | You do it | ❌ | ❌ | ✅ Runs CI again to verify |
-| Remembers past failures | ❌ | ❌ | ❌ | ✅ Investigation history |
+|                                             | Manual debugging | Paste the log into a chatbot | RAG chatbot over your repo | **FlowFix**                              |
+| ------------------------------------------- | ---------------- | ---------------------------- | -------------------------- | ---------------------------------------- |
+| Finds the real error in a long log          | You do it        | Partly                       | Partly                     | ✅ Automated                              |
+| Sees what changed since it last worked      | You do it        | ❌                            | ❌                          | ✅ Last-known-good comparison             |
+| Backs claims with evidence                  | You do it        | ❌ Often just a guess         | ❌                          | ✅ Every claim cites logs, diffs or files |
+| Says how sure it is                         | ❌                | ❌                            | ❌                          | ✅ Confirmed / likely / possible          |
+| Avoids blaming the latest commit by default | You do it        | ❌                            | ❌                          | ✅ Must show a connection first           |
+| Proposes a fix                              | You write it     | ✅                            | ✅                          | ✅ Reviewed by a human                    |
+| Checks the fix actually works               | You do it        | ❌                            | ❌                          | ✅ Runs CI again to verify                |
+| Remembers past failures                     | ❌                | ❌                            | ❌                          | ✅ Investigation history                  |
 
-**In short:** a chatbot answers *"what does this error mean?"*. PipelineMedic answers *"what changed, what is the evidence, and did the fix really work?"*
+**In short:** a chatbot answers *"what does this error mean?"*. FlowFix answers *"what changed, what is the evidence, and did the fix really work?"*
 
-> Honest note: other AI tools for CI failures exist too. PipelineMedic does not claim to be the only one. It focuses on a stricter, evidence-first process.
+> Honest note: other AI tools for CI failures exist too. FlowFix does not claim to be the only one. It focuses on a stricter, evidence-first process.
 
 ---
 
 ## Design principles
 
 - 🔒 **Safe by default.** Read-only access at first. Nothing in your repository changes without human approval.
-- 🧾 **Evidence over guesses.** If there is not enough evidence, PipelineMedic says so instead of inventing a cause.
+- 🧾 **Evidence over guesses.** If there is not enough evidence, FlowFix says so instead of inventing a cause.
 - 🧠 **AI reasons, code verifies.** Facts come from the GitHub API and parsers, not from the model's imagination.
 - ✅ **A fix only counts once it is verified** by tests and a new CI run.
 - 🛡️ **Untrusted input stays untrusted.** Logs, commit messages and files are treated as data, never as instructions, and secrets are removed before anything is sent to an AI model.
