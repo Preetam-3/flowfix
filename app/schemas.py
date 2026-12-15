@@ -30,3 +30,10 @@ class ClassificationResult(BaseModel):
     confidence: float
     matched_rules: list[str]
     evidence: list[EvidenceLine]
+
+
+class Excerpt(BaseModel):
+    lines: list[EvidenceLine] = Field(default_factory=list)
+    original_line_count: int = 0
+    char_count: int = 0
+    truncated: bool = False
