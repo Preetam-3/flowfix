@@ -1,4 +1,4 @@
-from typing import Annotated, Optional
+from typing import Annotated, Literal, Optional
 
 from pydantic import BaseModel, Field
 
@@ -37,3 +37,12 @@ class Excerpt(BaseModel):
     original_line_count: int = 0
     char_count: int = 0
     truncated: bool = False
+
+
+class Diagnosis(BaseModel):
+    category: Literal[
+        "config_or_secret", "lint", "dependency", "build", "test_failure", "unknown"
+    ]
+    root_cause: str
+    evidence_lines: list[int] = Field(default_factory=list)
+    confidence: Literal["confirmed", "likely", "possible"]
