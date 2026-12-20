@@ -46,3 +46,12 @@ class Diagnosis(BaseModel):
     root_cause: str
     evidence_lines: list[int] = Field(default_factory=list)
     confidence: Literal["confirmed", "likely", "possible"]
+
+
+class SavedReport(BaseModel):
+    id: int
+    created_at: str
+    filename: str
+    excerpt: Excerpt
+    rule_result: ClassificationResult
+    diagnosis: Diagnosis | None
