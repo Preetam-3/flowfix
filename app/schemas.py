@@ -55,3 +55,9 @@ class SavedReport(BaseModel):
     excerpt: Excerpt
     rule_result: ClassificationResult
     diagnosis: Diagnosis | None
+
+
+class AnalyzeResponse(BaseModel):
+    id: int
+    rule_result: ClassificationResult
+    diagnosis: Diagnosis | None
