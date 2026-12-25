@@ -1,0 +1,50 @@
+{
+  "jobs": [
+    {
+      "id": 151434835194,
+      "run_id": 49224892475,
+      "name": "docker-build",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-14T06:10:11Z",
+      "completed_at": "2026-12-14T06:10:21Z",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Run docker/setup-buildx-action@v3",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Run docker build -t failing-lab-image .",
+          "conclusion": "failure"
+        },
+        {
+          "number": 7,
+          "name": "Post Run docker/setup-buildx-action@v3",
+          "conclusion": "success"
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}
